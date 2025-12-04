@@ -1,4 +1,100 @@
 .modal-create-task {
-  width: 500px;
-  height: 500px;
+  width: 520px;
+  max-width: calc(100% - 48px);
+  max-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  background-color: var(--bg-card);
+  padding: var(--padding-lg);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+  border-radius: var(--border-radius-lg);
+  overflow: hidden;
+}
+
+.modal-create-task-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 56px;
+  font-weight: var(--font-weight-xxl);
+  font-size: var(--font-size-xl);
+  color: var(--text-color-default);
+  border-bottom: 1px solid var(--border-color-header);
+  padding-bottom: var(--spacing-sm);
+}
+
+.modal-create-task-title {
+  display: inline-block;
+}
+
+.modal-close-btn {
+  background: transparent;
+  border: none;
+  color: var(--text-color-secondary);
+  font-size: 1.25rem;
+  line-height: 1;
+  padding: 6px 8px;
+  border-radius: var(--border-radius-sm);
+  cursor: pointer;
+}
+
+.modal-close-btn:hover {
+  background: rgba(0, 0, 0, 0.04);
+  color: var(--text-color-default);
+}
+
+.modal-create-task-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  padding-top: var(--spacing-md);
+  overflow: auto;
+  flex: 1 1 auto;
+}
+
+.form-create-task-controll {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.form-create-task-controll > label {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-md);
+  color: var(--text-color-default);
+}
+
+.form-create-task-controll > input,
+.form-create-task-controll > textarea,
+.form-create-task-controll > select {
+  border-radius: var(--border-radius-sm);
+  border: 1px solid var(--border-color-default);
+  padding: 0.5rem 0.75rem;
+  font-size: var(--font-size-md);
+  color: var(--text-color-default);
+  background: #fff;
+}
+
+.form-create-task-controll > textarea {
+  min-height: 120px;
+  max-height: 300px;
+  resize: vertical;
+  padding: 0.75rem;
+}
+
+.modal-create-task-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--spacing-md);
+  padding-top: var(--spacing-lg);
+}
+
+/* small responsive tweak */
+@media (max-width: 420px) {
+  .modal-create-task {
+    width: calc(100% - 32px);
+    padding: var(--spacing-md);
+  }
 }

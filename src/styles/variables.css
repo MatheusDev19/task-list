@@ -76,7 +76,8 @@
   --padding-xl: 32px;
 
   /* BORDER COLOR */
-  --border-color-default: #e5e7eb;
+  --border-color-header: #e5e7eb;
+  --border-color-default: #d1d5db;
   --border-color-btn-outlined: #4f46e5;
   --border-color-btn-outlined-hover: #4e46aa;
 }

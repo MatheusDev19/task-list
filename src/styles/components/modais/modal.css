@@ -4,7 +4,7 @@
   min-width: 400px;
   border: none;
   outline: none;
-  border-radius: var(--border-radius-sm);
+  border-radius: var(--border-radius-lg);
   padding: var(--padding-lg);
   opacity: 0;
   transform: scale(0.9);

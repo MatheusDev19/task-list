@@ -28,14 +28,34 @@
 
     <dialog id="modal-create-task" class="modal modal-create-task">
       <form method="dialog">
-        <div class="modal-header">Create Task</div>
-        <div class="modal-content">
-          <div class="form-field-group">
-            <label for="name-task-field" class="col-form-label">Name task:</label>
-            <input type="text" class="form-control" id="name-task-field" />
+        <div class="modal-create-task-header">
+          <span class="modal-create-task-title">Create Task</span>
+          <button type="button" class="modal-close-btn" aria-label="Fechar">×</button>
+        </div>
+        <div class="modal-create-task-content">
+          <div class="form-create-task-controll">
+            <label for="name-task-field">Name task</label>
+            <input placeholder="Task name" type="text" id="name-task-field" />
+          </div>
+          <div class="form-create-task-controll">
+            <label for="description-task-field">Description</label>
+            <textarea
+              placeholder="Task description"
+              id="description-task-field"
+            ></textarea>
+          </div>
+          <div class="form-create-task-controll">
+            <label for="status-task-field">Status </label>
+            <select name="status-task-field" id="status-task-field">
+              <option selected value="to-do">To do</option>
+              <option value="in-progress">In progress</option>
+              <option value="pending">Pending</option>
+              <option value="done">Done</option>
+            </select>
           </div>
         </div>
-        <div class="modal-actions">
+
+        <div class="modal-create-task-actions">
           <button class="btn btn-outlined no-hover" type="reset">
             Cancelar
           </button>
